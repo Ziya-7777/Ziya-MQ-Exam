@@ -27,7 +27,7 @@ img{
 }
 
 html body{
-  font-family: 'Montserrat', sans-serif;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .f-family{
@@ -92,7 +92,7 @@ ul li{
 .m-t-2{
     margin-top: 2rem;
 }
-
+/*header section starts*/
 header {
     background-color: var(--theme-black--);
     border-bottom: 1px solid #eee;
@@ -119,8 +119,12 @@ header {
 }
 
 .nav-links li a {
-    text-decoration: none;
+    
     color: var(--theme-white--);
+}
+
+.nav-links li .shop{
+    color: var(--theme-6c63ff);
 }
 
 .nav-links li a:hover{
@@ -148,50 +152,83 @@ header {
     color: var(--theme-white--);
     background-color:var(--theme-gray);
 }
+/*header section ends*/
+/*hero section starts*/
 .hero {
     display: flex;
-    background-color: #1c1e26;
+    background-color: #1f1f29;
     padding: 50px;
-    color: white;
+    color: var(--theme-white--);
     justify-content: center;
     align-items: center;
 }
 
+.hero .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; 
+    width: 1100px;
+    gap: 40px;
+}
+
 .hero-image img {
-    max-width: 350px;
+    width: 350px;
 }
 
 .hero-text {
-    max-width: 400px;
+    width: 400px;
     margin-left: 50px;
 }
 
 .hero-text h1 {
-    font-size: 2rem;
+    font-size: 22px;
     margin-bottom: 15px;
+    line-height: 1.5;
 }
 
 .hero-text p {
     margin-bottom: 20px;
-    color: #cfcfcf;
+    color: var(--theme-white--);
+    line-height: 1.5;
+    font-size: 18px;
 }
 
 .hero-text button {
     background-color: transparent;
-    border: 2px solid #5f5fff;
-    color: #5f5fff;
+    border: 2px solid var(--theme-6c63ff);
+    color: var(--theme-6c63ff);
     padding: 10px 20px;
     cursor: pointer;
     font-weight: bold;
 }
 
+.hero-text button:hover{
+    color:var(--theme-white--);
+    background-color: var(--theme-6c63ff);
+    transition: all 0.3s ease-in-out;
+}
+
+/*hero section ends*/
+/*product section starts*/
 .products {
     padding: 40px;
     text-align: center;
 }
 
+.products h2{
+    padding: 20px 0 0 25px;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.products p{
+    padding: 15px 0 0 0;
+    font-size: 18px;
+    font-weight: 600;
+}
 .products .subtitle {
-    color: gray;
+    color: var(--theme-gray);
     font-size: 0.9rem;
 }
 
@@ -211,21 +248,40 @@ header {
 }
 
 .stock {
-    color: gray;
-    font-size: 0.9rem;
-}
-
-.price {
-    color: #3b3bbd;
-    font-size: 1.1rem;
+    color: var(--theme-gray);
+    font-size: 26px;
     font-weight: bold;
 }
 
-footer {
-    background-color: black;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    font-size: 0.8rem;
+.price {
+    color: var(--theme-background);
+    font-size: 24px;
+    font-weight: bold;
 }
 
+/*product section ends*/
+/*footer section starts*/
+footer {
+    background: var(--theme-black--);
+    color: var(--theme-white--);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+}
+
+footer .social a {
+    margin-left: 10px;
+    color: var(--theme-white--);
+}
+
+footer .social a i{
+    color: var(--theme-white--);
+}
+
+footer .social a i:hover{
+   color: var(--theme-gray);
+  transition: all 0.3s ease-in-out;
+}
+
+/*footer section ends*/
